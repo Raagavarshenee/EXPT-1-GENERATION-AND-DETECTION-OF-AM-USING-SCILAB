@@ -57,14 +57,48 @@ PROCEDURE
  Refer Algorithms and write code for the experiment. 
  Open SCILAB in System 
  Type your code in New Editor 
- Save the file 
+ Save the file
+CODE:
+clc;
+clear;
+close all;
+Em=25;
+Fm=500;
+Ec=50;
+Fc=5000;
+Fs=50000;
+t=0:1/Fs:3/Fm;
+am=Em*sin(2*%pi*Fm*t);
+subplot(3,1,1);
+plot(t,am);
+title("Message Signal");
+
+c=Ec*sin(2*%pi*Fc*t);
+subplot(3,1,2);
+plot(t,c);
+title("carrier signal");
+
+eam=(Ec+am) .* cos(2*%pi*Fc*t);
+subplot(3,1,3);
+plot(t,eam);
+title("AM wave");
+
 # TABULATION
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-29 at 6 05 47 PM" src="https://github.com/user-attachments/assets/4d4ffa44-e20d-44ed-861b-564ac6ffff81" />
+
 
 # CALCULATION
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-29 at 6 05 48 PM" src="https://github.com/user-attachments/assets/7cb49d10-9e0c-427b-95a4-c6cdb6556570" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-29 at 6 05 48 PM (1)" src="https://github.com/user-attachments/assets/3c2dfdfb-6865-4de9-bde7-8f12dba2d514" />
+
+
 
 # MODEL GRAPH 
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-29 at 6 05 48 PM (2)" src="https://github.com/user-attachments/assets/b3862aeb-3d47-43cb-acc5-7ea6692cbdd3" />
+
 
 # RESULT
+Hence, amplitude modulation and demodulation is generated and detected using scilab.
 
 
 
