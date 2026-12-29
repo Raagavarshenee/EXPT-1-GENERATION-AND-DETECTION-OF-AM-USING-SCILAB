@@ -85,14 +85,11 @@ title("AM wave");
 # TABULATION
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-29 at 6 05 47 PM" src="https://github.com/user-attachments/assets/4d4ffa44-e20d-44ed-861b-564ac6ffff81" />
 # CALCULATION
-
-
-<img width="1200" height="1600" alt="WhatsApp Image 2026-12-29 at 6 05 48 PM" src="https://github.com/user-attachments/assets/bfc0312f-148d-41f1-ba0a-8238939560f5" />
-<img width="1600" height="1200" alt="WhatsApp Image 2026-12-29 at 6 05 48 PM (1)" src="https://github.com/user-attachments/assets/cd9ab1c8-83fb-4401-8734-6c75ab5d757a" />
+<img width="1279" height="1600" alt="WhatsApp Image 2026-12-29 at 6 39 59 PM" src="https://github.com/user-attachments/assets/241d7eb9-7fd2-433f-9293-a7c6963500f5" />
+<img width="903" height="1600" alt="WhatsApp Image 2026-12-29 at 6 40 00 PM" src="https://github.com/user-attachments/assets/c0b6d372-9407-466b-8b82-b64fa8c73a70" />
 
 
 # MODEL GRAPH 
-
 
 <img width="1200" height="1600" alt="WhatsApp Image 2026-12-29 at 6 05 48 PM (2)" src="https://github.com/user-attachments/assets/9c261b60-c331-4a6d-a2d5-39cc52cc8bee" />
 
