@@ -83,6 +83,7 @@ subplot(3,1,3);
 plot(t,eam);
 title("AM wave");
 
+
 # TABULATION
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-29 at 6 05 47 PM" src="https://github.com/user-attachments/assets/4d4ffa44-e20d-44ed-861b-564ac6ffff81" />
 
