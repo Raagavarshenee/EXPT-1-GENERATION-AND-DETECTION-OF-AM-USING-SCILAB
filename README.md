@@ -96,7 +96,7 @@ title("AM wave");
 
 
 # RESULT
-Hence, amplitude modulation and demodulation is generated and detected using scilab.
+Hence, amplitude modulation and demodulation is generated and detected using scilab
 
 
 
