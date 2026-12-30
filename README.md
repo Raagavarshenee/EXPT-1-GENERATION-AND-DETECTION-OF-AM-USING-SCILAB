@@ -92,6 +92,10 @@ title("AM wave");
 # MODEL GRAPH 
 <img width="1200" height="1600" alt="WhatsApp Image 2026-12-29 at 6 05 48 PM (2)" src="https://github.com/user-attachments/assets/9c261b60-c331-4a6d-a2d5-39cc52cc8bee" />
 
+MARK SPLIT-UP:
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-30 at 2 28 43 PM" src="https://github.com/user-attachments/assets/898ccb90-a35c-4092-adf2-74774bc426cc" />
+
+
 
 
 
